@@ -1,0 +1,22 @@
+# Xcode
+xcuserdata/
+DerivedData/
+build/
+*.hmap
+*.o
+*.a
+*.dylib
+*.so
+*.exe
+*.ipa
+*.dSYM.zip
+*.dSYM
+timeline.xctimeline
+playground.xcworkspace
+.swiftpm/
+.build/
+.DS_Store
+__pycache__/
+
+# Rendered App Store screenshots (regenerate with scripts/render-screenshots.py)
+marketing/AppStoreScreenshots/

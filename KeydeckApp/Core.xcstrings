@@ -1,0 +1,121 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Delete Keydeck data" : {
+      "comment" : "Phrase the user must type before deleting Keydeck data",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete Keydeck data"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "删除 Keydeck 数据"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "刪除 Keydeck 資料"
+          }
+        }
+      }
+    },
+    "Keydeck app" : {
+      "comment" : "Uninstall target label for the Keydeck app bundle",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keydeck app"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keydeck 应用"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keydeck 應用程式"
+          }
+        }
+      }
+    },
+    "Keydeck data" : {
+      "comment" : "Uninstall target label for Keydeck application data",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keydeck data"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keydeck 数据"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keydeck 資料"
+          }
+        }
+      }
+    },
+    "Keydeck keeps your typing progress in a local file on this Mac. Nothing is uploaded or shared." : {
+      "comment" : "Privacy statement shown in General settings",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keydeck keeps your typing progress in a local file on this Mac. Nothing is uploaded or shared."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keydeck 把你的打字进度保存在这台 Mac 的本地文件里，不会上传或分享任何数据。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keydeck 把你的打字進度儲存在這台 Mac 的本機檔案裡，不會上傳或分享任何資料。"
+          }
+        }
+      }
+    },
+    "No content" : {
+      "comment" : "Fallback shown when the content provider is unavailable",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No content"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "没有内容"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "沒有內容"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

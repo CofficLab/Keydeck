@@ -1,0 +1,29 @@
+{
+  "supportUrl": "https://coffic.cn/",
+  "marketingUrl": "https://coffic.cn/",
+  "privacyPolicyUrl": "https://coffic.cn/privacy",
+  "copyright": "© 2026-present Yueyi Network",
+  "locales": {
+    "en-US": {
+      "name": "Keydeck",
+      "subtitle": "Touch typing, offline",
+      "keywords": "typing,touch typing,keyboard,practice,wpm,accuracy,offline,learn,skill,finger,lesson,keydeck",
+      "promotionalText": "Learn touch typing one key at a time. Five courses, 30 lessons, an on-screen keyboard with finger zones, and every result stored on your Mac.",
+      "description": "Keydeck teaches touch typing the way it is actually learned: one key at a time, with your fingers on the home row and your eyes on the screen.\n\nFEATURES\n• Five courses and 30 lessons — home row, top row, bottom row, numbers and symbols, then the full keyboard\n• Physical key positions — every key is judged by where it sits, so any keyboard layout and any input method works\n• On-screen keyboard — the next key lights up and each key is tinted with the finger that should press it\n• Strict scoring — a wrong key does not move forward, so the highlight always points at the right key\n• Speed and accuracy — words per minute, accuracy, time and mistakes update while you type\n• Weak key tracking — mistakes are counted per key so you know which fingers need work\n• Deterministic lessons — the same lesson always produces the same text, so scores are comparable\n• Caps Lock aware — lessons with capitals judge correctly whether Caps Lock is on or off\n• Local by design — your progress lives in a file on this Mac and is never uploaded\n\nNo account, no subscription, no network. Requires macOS 14.0 or later."
+    },
+    "zh-Hans": {
+      "name": "Keydeck",
+      "subtitle": "离线盲打练习",
+      "keywords": "打字,盲打,键盘,练习,指法,速度,准确率,离线,学习,课程,键位,打字练习",
+      "promotionalText": "一次掌握一个键，循序渐进学会盲打。5 个阶段、30 节课，屏幕键盘标出指法分区，成绩全部保存在你的 Mac 本地。",
+      "description": "Keydeck 用真正有效的方式教你盲打：一次只学一个键，手指放在基准键位上，眼睛只看屏幕。\n\n功能亮点\n• 5 个阶段 30 节课 —— 基准键位、上排、下排、数字与符号，最后是全键盘\n• 按物理键位判定 —— 只看键的位置，任何键盘布局与输入法都不影响成绩\n• 屏幕键盘 —— 下一个键会亮起，每个键都标出该用哪根手指\n• 严格判定 —— 敲错不会前进，高亮始终指向正确的键\n• 速度与准确率 —— 每分钟字数、准确率、用时与错误数实时更新\n• 薄弱键统计 —— 错误按键位累计，一眼看出哪根手指需要加强\n• 练习文本固定 —— 同一节课每次内容相同，前后成绩可以直接比较\n• 支持大写锁定 —— 无论是否开启 Caps Lock，含大写字母的课程都能正确判定\n• 数据存在本机 —— 进度保存在本地文件，绝不上传\n\n无需账号、无订阅、不联网。需要 macOS 14.0 或更高版本。"
+    },
+    "zh-Hant": {
+      "name": "Keydeck",
+      "subtitle": "離線盲打練習",
+      "keywords": "打字,盲打,鍵盤,練習,指法,速度,準確率,離線,學習,課程,鍵位,打字練習",
+      "promotionalText": "一次掌握一個鍵，循序漸進學會盲打。5 個階段、30 節課，螢幕鍵盤標出指法分區，成績全部儲存在你的 Mac 本機。",
+      "description": "Keydeck 用真正有效的方式教你盲打：一次只學一個鍵，手指放在基準鍵位上，眼睛只看螢幕。\n\n功能亮點\n• 5 個階段 30 節課 —— 基準鍵位、上排、下排、數字與符號，最後是全鍵盤\n• 按實體鍵位判定 —— 只看鍵的位置，任何鍵盤佈局與輸入法都不影響成績\n• 螢幕鍵盤 —— 下一個鍵會亮起，每個鍵都標出該用哪根手指\n• 嚴格判定 —— 敲錯不會前進，高亮始終指向正確的鍵\n• 速度與準確率 —— 每分鐘字數、準確率、用時與錯誤數即時更新\n• 薄弱鍵統計 —— 錯誤按鍵位累計，一眼看出哪根手指需要加強\n• 練習文字固定 —— 同一節課每次內容相同，前後成績可以直接比較\n• 支援大寫鎖定 —— 無論是否開啟 Caps Lock，含大寫字母的課程都能正確判定\n• 資料存在本機 —— 進度儲存在本機檔案，絕不上傳\n\n無需帳號、無訂閱、不連網。需要 macOS 14.0 或更高版本。"
+    }
+  }
+}
